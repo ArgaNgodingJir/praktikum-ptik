@@ -12,3 +12,7 @@ Repository latihan Git dan GitHub untuk mata kuliah PTIK.
 
 - Pertemuan ini: belajar dasar Git
 - Target: memahami add, commit, log, dan push
+
+#Perubahan Baru
+
+SkullyX is on the way [!]
