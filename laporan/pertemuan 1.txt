@@ -1,0 +1,5 @@
+Laporan Praktikum PTIK - Pertemuan 1
+Topik: Pengenalan Version Control System (Git & GitHub)
+Catatan:
+- Memahami alur Working Directory, Staging Area, Local Repository, dan GitHub.
+- Mengonfigurasi identitas user.name dan user.email pada Git.

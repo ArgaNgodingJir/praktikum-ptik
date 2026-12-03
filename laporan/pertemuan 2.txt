@@ -1,0 +1,6 @@
+Laporan Praktikum PTIK - Pertemuan 2
+Topik: Membuat Repository, Melacak Perubahan, Branch, dan Push
+Catatan:
+- Menggunakan git init, git status, git add, git commit, dan git log --oneline.
+- Memeriksa perbedaan perubahan menggunakan git diff.
+- Menghubungkan repository lokal ke GitHub dan melakukan git push.
